@@ -28,7 +28,7 @@ It will give you more options, click "Update, Cancel and more"
 
 ## Step 5: 
 
-A drop-down will appear, click "End Membership"
+A drop-down menu will appear, click "End Membership"
 
 ![End](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/4.JPG)
 
@@ -40,13 +40,13 @@ It will ask if you want to cancel the benefits, click "Cancel My Benefits"
 
 ## Step 7: 
 
-It will ask again, you will lose benefits, click "Continue to Cancel"
+It will inform that you will lose benefits, click "Continue to Cancel"
 
 ![End](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/Before%20you%20go%206.jpg)
 
 ## Step 8: 
 
-You will see a lot of options; scroll down at the bottom of the page you will see "Cancel your membership"
+You will see a lot of options; scroll down at the bottom of the page you will see "Cancel your membership", click this option.
 
 ![Scroll](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/Sorry%20to%20see%20you%20go%207.jpg)
 
@@ -56,7 +56,7 @@ Here:
 
 ## Step 9: 
 
-Now is canceled and you will be refunded if you had days left of your membership. Make sure you see this message:
+Now it's canceled and you will be refunded the days left of your membership. Make sure you see this message:
 
 ![over](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/9.JPG)
 
