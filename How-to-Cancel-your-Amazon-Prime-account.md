@@ -7,7 +7,9 @@ _Sometimes we are in difficult times, we need to cancel some accounts that we do
 ## Step 1: Login to your Amazon account
 
 Go to [Amazon](www.amazon.com)
-sign in to your account 
+1. Sign in to your account 
+2. Go to your account as shown in the picture
+![Account](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/list%20account%201.jpg)
 
 
 
