@@ -1,10 +1,10 @@
-## Easy way to cancel you Amazon Prime Account
+## Easy way to cancel your Amazon Prime Account
 
 ### Summary
 
-_Sometimes we are in difficult times, we need to cancel some accounts that we don't need anymore. So here are some easy steps to cancel you Amazon prime account. No need to worry you will still have your Amazon account._
+_Sometimes we are in difficult times, we need to cancel some accounts that we don't need anymore. So here are some easy steps to cancel your Amazon Prime account. No need to worry you will still have your Amazon account. _
 
-## Step 1: Login to your Amazon account
+## Step 1: Log in to your Amazon account
 
 Go to [Amazon](www.amazon.com) and click sign in.
 
@@ -40,17 +40,17 @@ It will ask if you want to cancel the benefits, click "Cancel My Benefits"
 
 ## Step 7: 
 
-It will ask again, you will loose benefits, click "Continue to Cancel"
+It will ask again, you will lose benefits, click "Continue to Cancel"
 
 ![End](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/Before%20you%20go%206.jpg)
 
 ## Step 8: 
 
-Now you need to confirm that you want to cancel, at first you won't see any cancel buttons. You will need to scroll down.
+You will see a lot of options; scroll down at the bottom of the page you will see "Cancel your membership"
 
 ![Scroll](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/Sorry%20to%20see%20you%20go%207.jpg)
 
-If you scroll down you will find the cancel button, "Cancel your membership"
+Here:
 
 ![Cancel again](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/8.JPG)
 
@@ -62,6 +62,6 @@ Now is canceled and you will be refunded if you had days left of your membership
 
 ## Summary
 
-_With this steps you will no longer have the Prime Membership, you will also get a confirmation e-mail that everything is cancel and with the amount that will be refunded to the card._
+_With these steps you will no longer have the Prime Membership, you will also get a confirmation e-mail that everything is canceled and with the amount that will be refunded to the card._
 
 
