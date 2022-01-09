@@ -9,8 +9,9 @@ _Sometimes we are in difficult times, we need to cancel some accounts that we do
 Go to [Amazon](www.amazon.com)
 1. Sign in to your account 
 2. Go to your account as shown in the picture
+<br>
 ![Account](https://github.com/Ixba85/Technical-Writing-portfolio/blob/main/list%20account%201.jpg)
-
+</br>
 
 
 
