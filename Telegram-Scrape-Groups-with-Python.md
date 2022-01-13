@@ -5,7 +5,7 @@
 
 # Prerequisites
 
- ### Already you have python?  
+ ### How do you know if you have Python installed?  
  
 Check if you already have Python on your computer, how do you check this? 
 
