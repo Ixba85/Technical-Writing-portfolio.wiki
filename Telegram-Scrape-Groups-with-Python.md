@@ -14,7 +14,7 @@ Check if you already have Python on your computer, how do you check this?
 3.	Press enter 
 4.	In cmd type “python  --version” without the quotation mark.
 
-If you have installed it, it will tell you the version number, if not no worries follow these to install it 
+If you have installed it, it will tell you the version number, if not no worries follow these steps to install it 
 
 ### Install Python
 
