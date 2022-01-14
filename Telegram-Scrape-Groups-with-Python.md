@@ -129,3 +129,77 @@ Now that you have python and install everything from above, you will need some i
 
 9.	It will give you API and HASH, save them you will need them for the code.
 
+# The Telegram Bot 
+
+Now the fun part, thanks to redianmarku, who provided the code. I follow his code and inspire me to do this. To download the script go to his Github. 
+
+### Where is the code? 
+
+1.	Go to https://github.com/redianmarku/telegram-dm-bot
+
+2.	 Click the Green Button “Code” 
+
+3.	There are 3 options, you can download Zip or use Git to download it 
+
+1.	Copy the link to the repository 
+
+2.	On your Keyboard click the windows key 
+
+3.	Type “cmd” 
+
+4.	Then type “cd Desktop”
+
+5.	Type “git clone https://github.com/redianmarku/telegram-dm-bot.git”
+
+6.	Then you will have the folder in your Desktop 
+
+## How does it work? 
+
+1.	Open Visual Studio code. 
+
+2.	Click “File”.
+
+3.	Open the Folder (telegram-dm-bot.git) and choose the desktop folder that you created.
+
+4.	Now you will see 3 files.
+
+5.	Now open the terminal window.
+
+6.	Click terminal > new terminal. 
+
+7.	Now type: “python setup.py -i”.
+
+8.	Then press “n” for no and “enter”.
+
+9.	This will install the requirements for the bot. 
+
+10.	Run the command “python setup.py -c”.
+
+### Here it will ask you now for the **API and HASH ID**
+
+11.	It will ask for the API code of telegram, paste it > enter. 
+
+12.	It will ask now for the HASH, paste it > enter. 
+
+13.	Now type your phone number with + country code.
+
+### Setup Complete, now we will run the Scraper for the groups.
+ 
+Type “cls”, if you like to clear the terminal. Then follow these steps to get the users:
+
+1.	In the terminal window type “python scraper.py” press enter.
+
+2.	It will ask for a Telegram code, check your telegram you will find the message code there.
+
+3.	Paste the code and press “enter”.
+
+4.	It will give you the option now to choose a group from your telegram. So you will have to be a member of the group. 
+
+5.	Choose the number to the left of the group and click “enter”.
+
+6.	It will scrape the group and create a file in the same folder named “members.csv”.
+
+
+# Disclaimer
+
+This manual was made for educational purposes and proof of concepts. I'm not accountable for any unlawful, unprecedented action and any violation of ToS administered by a third party.
