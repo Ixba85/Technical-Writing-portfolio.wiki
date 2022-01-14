@@ -107,7 +107,9 @@ Git is a tool for Devs that will help you with code management. It is a free and
 
 Now that you have python and install everything from above, you will need some information from Telegram. The bot will ask you to get the **API and HASH ID**, from your Telegram account. These are the steps to get them. 
 
-## Telegram API and HASH ID, Do these steps on your computer. 
+## Telegram API and HASH ID
+
+### How do I get them? 
 
 1.	Sign up for Telegram if you are not a User.
 
