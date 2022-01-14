@@ -153,7 +153,7 @@ Now the fun part, thanks to redianmarku, who provided the code. I follow his cod
 
 6.	Then you will have the folder in your Desktop 
 
-## How does it work? 
+## How do I get the users? 
 
 1.	Open Visual Studio code. 
 
@@ -199,6 +199,9 @@ Type “cls”, if you like to clear the terminal. Then follow these steps to ge
 
 6.	It will scrape the group and create a file in the same folder named “members.csv”.
 
+# Summary 
+
+You are done! Now you will have all the users in that member list. You can do this to all the groups that you like, you don't have to repeat all the steps to get the user you can start with 
 
 # Disclaimer
 
