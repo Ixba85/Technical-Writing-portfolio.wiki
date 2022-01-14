@@ -70,7 +70,7 @@ Python has a code editor called; IDLE (Integrated Development and Learning Envir
 
 Just click install for each Extension and you'll be all set. 
 
-## Another prerequisite "Git"
+## Last prerequisite "Git"
 
 ### What is Git?  
 
@@ -101,4 +101,29 @@ Git is a tool for Devs that will help you with code management. It is a free and
 11.	The next steps leave them as default, click next. 
 
 12.	And finish.  
+
+
+# Telegram
+
+Now that you have python and install everything from above, you will need some information from Telegram. The bot will ask you to get the **API and HASH ID**, from your Telegram account. These are the steps to get them. 
+
+## Telegram API and HASH ID, Do these steps on your computer. 
+
+1.	Sign up for Telegram if you are not a User.
+
+2.	Go to https://telegram.org/
+
+3.	Login with your cellphone number in this format (+ country code) all together 
+
+4.	After clicking next it will send you a code that begins with “Web login code.” 
+
+5.	Use the code to Sign in
+
+6.	Select API Development tools and fill out the form
+
+7.	Create a new App with your desired name and description
+
+8.	Then click “Create Application” 
+
+9.	It will give you API and HASH, save them you will need them for the code.
 
