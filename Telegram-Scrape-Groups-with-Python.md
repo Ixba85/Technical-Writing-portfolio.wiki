@@ -201,7 +201,10 @@ Type “cls”, if you like to clear the terminal. Then follow these steps to ge
 
 # Summary 
 
-You are done! Now you will have all the users in that member list. You can do this to all the groups that you like, you don't have to repeat all the steps to get the user you can start with 
+You are done! Now you will have all the users in that member list. You can do this to all the groups that you like, you don't have to repeat all the steps to get the user you can start with [How do I get the users?](https://github.com/Ixba85/Technical-Writing-portfolio/wiki/Telegram-Scrape-Groups-with-Python#how-do-i-get-the-users)
+
+
+
 
 # Disclaimer
 
