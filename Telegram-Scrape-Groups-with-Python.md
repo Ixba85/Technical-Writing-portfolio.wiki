@@ -33,7 +33,7 @@ If you have installed it, it will tell you the version number, if not no worries
 
 6.	Wait for the complete installation 
 
-Next will prompt to Disable the path length limit, this will allow Python to bypass the 260-character MAX_PATH limit, you can choose this option. The Disable path length limit option will not affect any other system settings. 
+It will prompt to disable the path length limit, this will allow Python to bypass the 260-character MAX_PATH limit, you can choose this option. The Disable path length limit option will not affect any other system settings. 
 
 **To verify that you have installed python successfully follow the first steps mentioned here [How do you know if you have Python installed?](https://github.com/Ixba85/Technical-Writing-portfolio/wiki/Telegram-Scrape-Groups-with-Python#do-you-have-python).**
 
