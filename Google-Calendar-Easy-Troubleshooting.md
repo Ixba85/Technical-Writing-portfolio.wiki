@@ -1,6 +1,7 @@
 ## Troubleshooting Calendar 
 
-### Some steps you need to know to troubleshoot Calendar 
+### Examples of how to troubleshoot Calendar.
+This manual was made for educational purposes and proof of concepts. Probably is outdated information. 
 
 ### _Basic Troubleshooting:_
 
@@ -13,7 +14,7 @@
 * Chrome should be the primary browser to work with. (if they are working on Safari is not supported)
 * Always check the Calendar and resource sharing settings
 
-### What you need to always ask for:
+### What information is useful to check:
 
 1. Troubleshooting info of the event;
 >*  Go to the event debugging URL at https://www.google.com/calendar/render?gsessionid=OK&eventdeb=1.
@@ -26,13 +27,11 @@
 >*The primary calendar is the user's email
 >*The secondary calendar you can find in the settings of that calendar. In calendar.google.com.
 
-3. Screenshots
+3. If the issue is notification, request the message header (if any)
 
-4. If the issue is notification, request the message header (if any)
+4. HAR file if there are any errors while using the interface of Google Calendar. 
 
-5. HAR file if there are any errors while performing anything in the calendar interface. 
-
-### The issue: The event is not being deleted: 
+### The event is not being deleted: 
 
 1. If the owner cannot delete the event, ask the Super admin if he can delete
 
@@ -46,11 +45,11 @@
 
 1. Get the event ID using the troubleshooting info
 
-> * Eg. Event{eid=_79rjcp7j2pim4bb36gsj5b2kc8pj0bb12gp3gbb3cli34opi64r6ccpmcc, organizer=user@domain.org, participant=user@domain.org, actor=user@domain.org, summary=Interview - Jeff Clark, status=CONFIRMED, seq=0, startTime=2018-05-23T15:00:00Z, endTime=2018-05-23T16:00:00Z} 
+> * Eg. Event{eid=_79rjcp7j2pim4bb36gsj5b2kc8pj0bb12gp3gbb3cli34opi64r6ccpmcc, organizer=user@domain.org, participant=user@domain.org, actor=user@domain.org, summary=Interview - John Doe, status=CONFIRMED, seq=0, startTime=2018-05-23T15:00:00Z, endTime=2018-05-23T16:00:00Z} 
 
-> * You will need what is next to “eid=” till the “comma”. -----
+> * You will need from “eid=” until the first “comma”. 
 
-2. Go to this page to sign in as the super admin or the affected user, [sign in](https://developers.google.com/calendar/v3/reference/events/delete.  )
+2. Go to this page to sign in as the super admin or the affected user, [developers sign in](https://developers.google.com/calendar/v3/reference/events/delete)
 
 3. On the right you will see 2 options, “Calendar Id” and “event Id” 
 > *Calendar Id: the email address that you want to delete the event 
@@ -58,7 +57,7 @@
 
 4. Click execute and allow the API 
 
-5. You should get a 200 that ok and the event was deleted 
+5. If you get 200, the event was deleted 
 
 ### Errors in the API
 
@@ -105,8 +104,6 @@ G. Save the capture by right-clicking on the grid and choosing "Save as HAR with
 
 ### Email log search:
 
-This can only be done by the customer, so send the correct instructions: 
-
 1. Go to Reports>Audit>Email log search. 
 2. Select a date range using the drop-down list, or specify a range using the calendar. The range is limited to the last 30 days. 
 3. Select sender 
@@ -122,3 +119,6 @@ This can only be done by the customer, so send the correct instructions:
 3. Remove the account and add it again 
 4. If there is a missing calendar, they need to add them manually 
 
+# Disclaimer
+
+This manual was made for educational purposes and proof of concepts. I'm not accountable for any unlawful, unprecedented action and any violation of ToS administered by a third party.
